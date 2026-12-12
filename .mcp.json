@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "humanoids": {
+      "type": "http",
+      "url": "https://humanoids.org/api/mcp"
+    }
+  }
+}

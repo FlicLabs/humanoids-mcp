@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "humanoids",
+  "owner": {
+    "name": "FlicLabs / HUMANOIDS.ORG",
+    "email": "hello@humanoids.org",
+    "url": "https://humanoids.org"
+  },
+  "metadata": {
+    "description": "Official HUMANOIDS.ORG Claude Code plugin marketplace: Zero-auth robotics MCP: 1,640 companies, 66 humanoid dossiers, 1,619 SKUs, BOM & physics tools.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "humanoids",
+      "source": "./",
+      "description": "Zero-auth Streamable HTTP MCP server for HUMANOIDS.ORG (humanoids-org-mcp v3.0.0, 36 live tools): query 1,640 global robotics companies across 86 countries, 66 humanoid dossiers, 1,619 datasheet-verified hardware SKUs, 260 open-source repos, 353 public robotics equities, joint/battery/bus sizing calculators, BOM auditing, fleet ROI/TCO, geopolitics, and 2026-2045 trajectory models.",
+      "version": "1.0.0",
+      "author": {
+        "name": "HUMANOIDS.ORG",
+        "email": "hello@humanoids.org",
+        "url": "https://humanoids.org"
+      },
+      "homepage": "https://humanoids.org",
+      "repository": "https://github.com/FlicLabs/humanoids-mcp",
+      "license": "MIT",
+      "category": "developer-tools",
+      "keywords": [
+        "mcp",
+        "mcp-server",
+        "robotics",
+        "humanoids",
+        "hardware",
+        "actuators",
+        "bom",
+        "embodied-ai",
+        "supply-chain",
+        "streamable-http"
+      ]
+    }
+  ]
+}

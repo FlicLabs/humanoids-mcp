@@ -1,0 +1,17 @@
+{
+  "name": "humanoids",
+  "owner": {
+    "name": "FlicLabs",
+    "email": "hello@humanoids.org"
+  },
+  "metadata": {
+    "description": "Official HUMANOIDS.ORG Cursor plugin marketplace: Zero-auth robotics MCP: 1,640 companies, 66 humanoid dossiers, 1,619 SKUs, BOM & physics tools."
+  },
+  "plugins": [
+    {
+      "name": "humanoids",
+      "source": ".",
+      "description": "Zero-auth Streamable HTTP MCP server for HUMANOIDS.ORG (humanoids-org-mcp v3.0.0, 36 live tools): query 1,640 global robotics companies across 86 countries, 66 humanoid dossiers, 1,619 datasheet-verified hardware SKUs, 260 open-source repos, 353 public robotics equities, joint/battery/bus sizing calculators, BOM auditing, fleet ROI/TCO, geopolitics, and 2026-2045 trajectory models."
+    }
+  ]
+}

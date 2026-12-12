@@ -1,0 +1,48 @@
+{
+  "name": "humanoids",
+  "version": "1.0.0",
+  "description": "Zero-auth Streamable HTTP MCP server for HUMANOIDS.ORG (humanoids-org-mcp v3.0.0, 36 live tools): query 1,640 global robotics companies across 86 countries, 66 humanoid dossiers, 1,619 datasheet-verified hardware SKUs, 260 open-source repos, 353 public robotics equities, joint/battery/bus sizing calculators, BOM auditing, fleet ROI/TCO, geopolitics, and 2026-2045 trajectory models.",
+  "author": {
+    "name": "HUMANOIDS.ORG",
+    "url": "https://humanoids.org"
+  },
+  "homepage": "https://humanoids.org",
+  "repository": "https://github.com/FlicLabs/humanoids-mcp",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "robotics",
+    "humanoids",
+    "hardware",
+    "actuators",
+    "bom",
+    "embodied-ai",
+    "supply-chain",
+    "streamable-http"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "HUMANOIDS.ORG",
+    "shortDescription": "Global humanoid robotics database, 1,619 hardware SKUs & sizing",
+    "longDescription": "Zero-auth Streamable HTTP MCP server for HUMANOIDS.ORG (humanoids-org-mcp v3.0.0, 36 live tools): query 1,640 global robotics companies across 86 countries, 66 humanoid dossiers, 1,619 datasheet-verified hardware SKUs, 260 open-source repos, 353 public robotics equities, joint/battery/bus sizing calculators, BOM auditing, fleet ROI/TCO, geopolitics, and 2026-2045 trajectory models.",
+    "developerName": "HUMANOIDS.ORG",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive"
+    ],
+    "websiteURL": "https://humanoids.org",
+    "supportURL": "https://humanoids.org/llms.txt",
+    "privacyPolicyURL": "https://github.com/FlicLabs/humanoids-mcp/blob/main/SECURITY.md",
+    "defaultPrompt": [
+      "Compare flagship humanoid robots side by side on payload, DoF, mass, compute, and disclosed unit price.",
+      "Size a rotary humanoid joint actuator and audit a robotics BOM against HUMANOIDS.ORG's 1,619 verified SKUs.",
+      "Model humanoid fleet ROI and labor wage crossover using official U.S. BLS OEWS wage benchmarks."
+    ],
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png",
+    "screenshots": [],
+    "brandColor": "#0284C7"
+  }
+}
