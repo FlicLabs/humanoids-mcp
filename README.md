@@ -1,5 +1,7 @@
 # HUMANOIDS.ORG — Global Humanoid Robotics Database & Engineering MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-fliclabs-humanoids-mcp-b9fd38b1/badge.svg)](https://www.tensorblock.co/mcp/servers/github-fliclabs-humanoids-mcp-b9fd38b1)
+
 [![FlicLabs/humanoids-mcp MCP server](https://glama.ai/mcp/servers/FlicLabs/humanoids-mcp/badges/score.svg)](https://glama.ai/mcp/servers/FlicLabs/humanoids-mcp) [![skills.sh](https://img.shields.io/badge/skills.sh-humanoids--mcp-111827)](https://skills.sh/fliclabs/humanoids-mcp) [![MCP Registry](https://img.shields.io/badge/MCP%20Registry-io.github.FlicLabs%2Fhumanoids-2563eb)](https://registry.modelcontextprotocol.io/v0/servers?search=humanoids) [![Validate Manifests & Skills](https://github.com/FlicLabs/humanoids-mcp/actions/workflows/validate.yml/badge.svg)](https://github.com/FlicLabs/humanoids-mcp/actions/workflows/validate.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
 
 Zero-auth Streamable HTTP MCP server for HUMANOIDS.ORG (humanoids-org-mcp v3.0.0, 36 live tools): query 1,640 global robotics companies across 86 countries, 66 humanoid dossiers, 1,619 datasheet-verified hardware SKUs, 260 open-source repos, 353 public robotics equities, joint/battery/bus sizing calculators, BOM auditing, fleet ROI/TCO, geopolitics, and 2026-2045 trajectory models.
