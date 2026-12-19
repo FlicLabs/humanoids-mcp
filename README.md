@@ -2,15 +2,17 @@
 
 [![FlicLabs/humanoids-mcp MCP server](https://glama.ai/mcp/servers/FlicLabs/humanoids-mcp/badges/score.svg)](https://glama.ai/mcp/servers/FlicLabs/humanoids-mcp) [![skills.sh](https://img.shields.io/badge/skills.sh-humanoids--mcp-111827)](https://skills.sh/fliclabs/humanoids-mcp) [![MCP Registry](https://img.shields.io/badge/MCP%20Registry-io.github.FlicLabs%2Fhumanoids-2563eb)](https://registry.modelcontextprotocol.io/v0/servers?search=humanoids) [![Validate Manifests & Skills](https://github.com/FlicLabs/humanoids-mcp/actions/workflows/validate.yml/badge.svg)](https://github.com/FlicLabs/humanoids-mcp/actions/workflows/validate.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
 
-Zero-auth Streamable HTTP MCP server for HUMANOIDS.ORG (humanoids-org-mcp v3.0.0, 36 live tools): query 1,640 global robotics companies across 86 countries, 66 humanoid dossiers, 1,619 datasheet-verified hardware SKUs, 260 open-source repos, 353 public robotics equities, joint/battery/bus sizing calculators, BOM auditing, fleet ROI/TCO, geopolitics, and 2026-2045 trajectory models.
+Zero-auth Streamable HTTP MCP server for HUMANOIDS.ORG (humanoids-org-mcp v3.1.0, 38 live tools): query 1,640 global robotics companies across 86 countries, 66 humanoid dossiers, 1,619 datasheet-verified hardware SKUs, 260 open-source repos, 353 public robotics equities, joint/battery/bus sizing calculators, BOM auditing, fleet ROI/TCO, geopolitics, and 2026-2045 trajectory models.
 
 - **Remote MCP Endpoint:** `https://humanoids.org/api/mcp`
-- **Live Server Info:** `humanoids-org-mcp` `v3.0.0` (36 verified live tools)
+- **Live Server Info:** `humanoids-org-mcp` `v3.1.0` (38 verified live tools)
 - **Official MCP Registry:** `io.github.FlicLabs/humanoids`
 - **Website & Documentation:** [https://humanoids.org](https://humanoids.org)
 - **Privacy & Security:** [https://github.com/FlicLabs/humanoids-mcp/blob/main/SECURITY.md](https://github.com/FlicLabs/humanoids-mcp/blob/main/SECURITY.md) · [SECURITY.md](./SECURITY.md)
 
 ---
+
+Search robotics companies and parts for free. A one-time $49 payment buys a ZIP of CSV and JSON tables linked by shared IDs. [Free sample ZIP](https://humanoids.org/dataset/sample) · [Review the export](https://humanoids.org/dataset)
 
 ## Install as a Plugin or Agent Skill
 
@@ -197,12 +199,14 @@ Add to `~/.gemini/config/mcp_config.json`:
 
 ---
 
-## Verified Live MCP Tools (36 Tools)
+## Verified Live MCP Tools (38 Tools)
 
-Documented directly from live `POST https://humanoids.org/api/mcp` JSON-RPC `tools/list` (`humanoids-org-mcp` v3.0.0):
+Documented directly from live `POST https://humanoids.org/api/mcp` JSON-RPC `tools/list` (`humanoids-org-mcp` v3.1.0):
 
 | Tool | Parameters (`*` required) | Description |
 | --- | --- | --- |
+| `get_pricing` | *(none)* | Compare the [free archive](https://humanoids.org/api/v1/data-package/archive) and [paid export](https://humanoids.org/dataset). |
+| `prepare_checkout` | `confirmed`* | Once you give permission, your assistant sets `confirmed` to `true`. Open the link it returns to review your order. You’re charged only when you confirm payment on Stripe. Download in the browser you used to pay. |
 | `get_public_data_package` | *(none)* | Get the version, collection counts, SHA-256 digest, and download URLs for the complete public robotics data package. |
 | `search_robot_comparisons` | `q`, `focus` | Find sourced head-to-head robot comparisons by model name, manufacturer, or engineering focus. |
 | `size_joint_actuator` | `lengthM`*, `linkMassKg`*, `payloadKg`*, `accelerationRadS2`*, `angleFromDownDeg`*, `outputSpeedRpm`*, +7 more | Size a rotary robot joint and compare the output demand with published actuator and reducer ratings. |

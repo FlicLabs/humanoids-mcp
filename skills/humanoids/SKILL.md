@@ -1,17 +1,17 @@
 ---
 name: humanoids
 description: >-
-  Zero-auth Streamable HTTP MCP server for HUMANOIDS.ORG (humanoids-org-mcp v3.0.0, 36 live tools): query 1,640 global robotics companies across 86 countries, 66 humanoid dossiers, 1,619 datasheet-verified hardware SKUs, 260 open-source repos, 353 public robotics equities, joint/battery/bus sizing calculators, BOM auditing, fleet ROI/TCO, geopolitics, and 2026-2045 trajectory models.
+  Zero-auth Streamable HTTP MCP server for HUMANOIDS.ORG (humanoids-org-mcp v3.1.0, 38 live tools): query 1,640 global robotics companies across 86 countries, 66 humanoid dossiers, 1,619 datasheet-verified hardware SKUs, 260 open-source repos, 353 public robotics equities, joint/battery/bus sizing calculators, BOM auditing, fleet ROI/TCO, geopolitics, and 2026-2045 trajectory models.
 license: MIT
 compatibility: Streamable HTTP MCP client (https://humanoids.org/api/mcp)
 metadata:
   author: FlicLabs / HUMANOIDS.ORG
-  version: "1.0.0"
+  version: "3.1.0"
   homepage: https://humanoids.org
   repository: https://github.com/FlicLabs/humanoids-mcp
 ---
 
-# HUMANOIDS.ORG MCP Server (`humanoids-org-mcp` v3.0.0)
+# HUMANOIDS.ORG MCP Server (`humanoids-org-mcp` v3.1.0)
 
 Use this skill whenever the user needs capabilities provided by **HUMANOIDS.ORG** via its live Streamable HTTP Model Context Protocol (MCP) server.
 
@@ -27,10 +27,14 @@ Authentication: **Zero-auth** (no API key or account required).
 claude mcp add --transport http humanoids https://humanoids.org/api/mcp
 ```
 
-## 2. Live MCP Tools (36 Verified Tools)
+Search robotics companies and parts for free. A one-time $49 payment buys a ZIP of CSV and JSON tables linked by shared IDs. [Free sample ZIP](https://humanoids.org/dataset/sample)
+
+## 2. Live MCP Tools (38 Verified Tools)
 
 | Tool | Parameters (`*` required) | Description |
 | --- | --- | --- |
+| `get_pricing` | *(none)* | Compare the [free archive](https://humanoids.org/api/v1/data-package/archive) and [paid export](https://humanoids.org/dataset). |
+| `prepare_checkout` | `confirmed`* | Once you give permission, your assistant sets `confirmed` to `true`. Open the link it returns to review your order. You’re charged only when you confirm payment on Stripe. Download in the browser you used to pay. |
 | `get_public_data_package` | *(none)* | Get the version, collection counts, SHA-256 digest, and download URLs for the complete public robotics data package. |
 | `search_robot_comparisons` | `q`, `focus` | Find sourced head-to-head robot comparisons by model name, manufacturer, or engineering focus. |
 | `size_joint_actuator` | `lengthM`*, `linkMassKg`*, `payloadKg`*, `accelerationRadS2`*, `angleFromDownDeg`*, `outputSpeedRpm`*, +7 more | Size a rotary robot joint and compare the output demand with published actuator and reducer ratings. |

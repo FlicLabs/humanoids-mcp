@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.FlicLabs/humanoids",
   "title": "HUMANOIDS.ORG — Global Humanoid Robotics Database & Engineering MCP",
-  "description": "Zero-auth robotics MCP: 1,640 companies, 66 humanoid dossiers, 1,619 SKUs, BOM & physics tools.",
-  "version": "1.0.0",
+  "description": "Search robotics companies and parts for free. Get linked CSV and JSON tables for $49 once.",
+  "version": "3.1.0",
   "websiteUrl": "https://humanoids.org",
   "icons": [
     {

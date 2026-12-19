@@ -1,7 +1,7 @@
 {
   "name": "humanoids",
-  "version": "1.0.0",
-  "description": "Zero-auth Streamable HTTP MCP server for HUMANOIDS.ORG (humanoids-org-mcp v3.0.0, 36 live tools): query 1,640 global robotics companies across 86 countries, 66 humanoid dossiers, 1,619 datasheet-verified hardware SKUs, 260 open-source repos, 353 public robotics equities, joint/battery/bus sizing calculators, BOM auditing, fleet ROI/TCO, geopolitics, and 2026-2045 trajectory models.",
+  "version": "3.1.0",
+  "description": "Zero-auth Streamable HTTP MCP server for HUMANOIDS.ORG (humanoids-org-mcp v3.1.0, 38 live tools): query 1,640 global robotics companies across 86 countries, 66 humanoid dossiers, 1,619 datasheet-verified hardware SKUs, 260 open-source repos, 353 public robotics equities, joint/battery/bus sizing calculators, BOM auditing, fleet ROI/TCO, geopolitics, and 2026-2045 trajectory models. Search robotics companies and parts for free. Get linked CSV and JSON tables for $49 once.",
   "author": {
     "name": "HUMANOIDS.ORG",
     "email": "hello@humanoids.org",
